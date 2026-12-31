@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ariba Batool, Human-Centred Generative AI Design</title>
+<meta name="description" content="Portfolio of Ariba Batool, final-year BS Computer Science student designing human-centred generative AI interfaces.">
+<style>
+:root{--paper:#faf6ef;--ink:#1d1a16;--coral:#b93a17;--teal:#147d74;--sand:#efe3d0;--muted:#6b6257;--card:#fffdf8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:var(--teal)}header{padding:28px 6vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--sand)}
+.logo{font-family:Georgia,serif;font-size:1.4rem;font-weight:700}nav a{margin-left:18px;text-decoration:none;color:var(--ink);font-weight:600}
+.hero{padding:72px 6vw 48px;max-width:1100px}.kicker{color:var(--coral);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+h1{font-family:Georgia,serif;font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.05;margin:.2em 0}h2{font-family:Georgia,serif;font-size:2rem;margin:0 0 18px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:760px}.btn{display:inline-block;background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;margin:14px 10px 0 0}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}section{padding:48px 6vw;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.card{background:var(--card);border:1px solid var(--sand);border-radius:18px;padding:24px}
+.status{display:inline-block;background:var(--sand);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:800;color:var(--coral)}
+.tags span{display:inline-block;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:2px 10px;margin:3px;font-size:.85rem}
+.note{background:#fff3e8;border-left:5px solid var(--coral);padding:16px 20px;border-radius:12px}
+footer{padding:36px 6vw;border-top:1px solid var(--sand);color:var(--muted)}@media(max-width:640px){nav a{margin:0 12px 0 0}.hero{padding-top:44px}}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:10}.skip:focus{left:12px;top:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}.filters button{font:inherit;font-weight:700;padding:9px 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.card[hidden]{display:none}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:640px){header{flex-direction:column}nav{display:flex;flex-wrap:wrap;gap:8px 16px}.btn{display:block;text-align:center;margin-right:0}section{padding:36px 6vw}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+html{scroll-behavior:smooth}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="logo">Ariba Batool</div><nav aria-label="Primary"><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main id="main" tabindex="-1">
+<div class="hero"><p class="kicker">Human-centred generative AI design</p>
+<h1>Interfaces that help people create with AI, confidently and honestly.</h1>
+<p class="lead">I am a final-year BS Computer Science student at the University of Sahiwal, CGPA 3.58/4.00 to the sixth semester, working across generative AI, prompt engineering, UI/UX design and digital creativity. My interest is how interface design can guide first-time creators, make authorship visible, and keep people in control.</p>
+<a class="btn" href="#work">View project roadmap</a><a class="btn alt" href="mailto:aribabatool2622@gmail.com">Contact me</a>
+<p class="note" style="margin-top:28px">Honest status: this local portfolio is newly established. Projects below are labelled planned or in development until genuine artefacts, process evidence and links are ready to publish. Nothing here is presented as completed work before it exists.</p></div>
+<section id="work" aria-labelledby="work-heading"><h2 id="work-heading">Featured project roadmap</h2>
+<div class="filters" role="group" aria-label="Filter projects by status">
+<button type="button" data-filter="all" aria-pressed="true">All projects</button>
+<button type="button" data-filter="development" aria-pressed="false">In development</button>
+<button type="button" data-filter="planned" aria-pressed="false">Planned</button>
+</div><p class="visually-hidden" id="filter-status" aria-live="polite"></p><div class="grid">
+<article class="card" data-status="development"><span class="status">In development, January 2027</span><h3>Signal Garden</h3><p>An original playable core-loop prototype about restoring a garden by reading signals and managing limited energy, with menu and HUD design study, playtest log and post-mortem.</p><p><strong>Focus:</strong> game interface, interaction design, playful systems.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned flagship</span><h3>Prompt Scaffold Studio</h3><p>Guided prompt choices for purpose, audience, composition, style and constraints, helping first-time creators move beyond the blank prompt box.</p><p><strong>Focus:</strong> generative AI, HCI, creative tools.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned</span><h3>Visible Authorship Studio</h3><p>A workflow that records prompts, edits, selection reasons and human decisions, producing a clear authorship statement for AI-assisted creative work.</p><p><strong>Focus:</strong> digital creativity, ethics, provenance.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned</span><h3>Accessible Prompting Companion</h3><p>Plain-language starters, examples, comparison views and undo patterns for low-confidence and multilingual creators.</p><p><strong>Focus:</strong> accessibility, inclusion, responsible AI.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned</span><h3>Human-Centred AI City Services</h3><p>A service prototype showing uncertainty, human override, privacy choices and failure recovery in one everyday city task.</p><p><strong>Focus:</strong> service design, trust, public AI.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned</span><h3>Presenting Uncertainty in Visual AI</h3><p>Interface patterns for confidence, alternatives and provenance, tested for user comprehension.</p><p><strong>Focus:</strong> visual AI, explanation, evaluation.</p></article>
+<article class="card" data-status="planned"><span class="status">Planned</span><h3>Responsible GenAI Design Pattern Library</h3><p>Documented interface patterns with example screens and rationale for guidance, authorship, uncertainty and human control.</p><p><strong>Focus:</strong> design systems, responsible AI, open documentation.</p></article>
+</div></section>
+<section id="research" aria-labelledby="research-heading"><h2 id="research-heading">Research interests</h2><p>Prompt scaffolding for novice creators, visible authorship in generative media, accessible AI interfaces, human-centred evaluation of creative tools, and game interfaces that teach systems through play. Current application themes include interaction design, digital creativity and responsible generative AI.</p></section>
+<section id="skills" aria-labelledby="skills-heading"><h2 id="skills-heading">Skills and education</h2><p><strong>Education:</strong> BS Computer Science, University of Sahiwal, seventh semester, session 2023 to 2027. Coursework includes artificial intelligence, software engineering, databases, networks, operating systems, data structures and information security.</p>
+<p class="tags"><span>Figma</span><span>Canva</span><span>UI/UX design</span><span>Responsive design</span><span>Prompt engineering</span><span>Generative AI</span><span>Digital content</span><span>Branding</span><span>Presentation design</span><span>LLM fundamentals</span></p>
+<p>CV: available on request and through application portals. A public downloadable CV will be linked here after final approval of public contact details. GitHub and LinkedIn links will be added once accounts are personally created and verified.</p></section>
+<section id="contact" aria-labelledby="contact-heading"><h2 id="contact-heading">Contact</h2><p>Email: <a href="mailto:aribabatool2622@gmail.com">aribabatool2622@gmail.com</a></p><p>Based in Sahiwal, Pakistan. Interested in funded Master's study, research assistantships and graduate roles in interaction design, HCI and human-centred generative AI.</p></section>
+</main><footer>Ariba Batool portfolio, local version prepared 31 December 2026. Project statuses are stated honestly and updated as genuine work is completed.</footer>
+<script>
+(function(){
+  var buttons=document.querySelectorAll('[data-filter]');
+  var cards=document.querySelectorAll('[data-status]');
+  var status=document.getElementById('filter-status');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var f=btn.getAttribute('data-filter');var shown=0;
+      buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b===btn));});
+      cards.forEach(function(c){var show=(f==='all'||c.getAttribute('data-status')===f);c.hidden=!show;if(show)shown++;});
+      status.textContent=shown+' project'+(shown===1?'':'s')+' shown.';
+    });
+  });
+})();
+</script>
+</body></html>
